@@ -1,0 +1,28 @@
+{
+  "options": {
+    "centerLabel": "thousand",
+    "compact": true,
+    "heading": "Why people aged 16 to 64 are inactive, Jul to Sep 2026",
+    "height": 200,
+    "labels": [
+      "Long-term sick",
+      "Studying",
+      "Family or home",
+      "Retired early",
+      "Other reason",
+      "Temporarily sick"
+    ],
+    "theme": "light",
+    "values": [
+      2681,
+      2471,
+      1591,
+      1057,
+      1048,
+      188
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "donut"
+}

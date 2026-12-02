@@ -1,0 +1,37 @@
+{
+  "options": {
+    "decimals": 1,
+    "heading": "Unemployment rate by age",
+    "height": 200,
+    "labels": [
+      "16 to 24",
+      "25 to 34",
+      "35 to 49",
+      "50 to 64"
+    ],
+    "series": [
+      "Before Covid (Dec 2019 to Feb 2020)",
+      "Now (Jul to Sep 2026)"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        11.8,
+        3.3,
+        2.4,
+        2.9
+      ],
+      [
+        15.1,
+        4,
+        3,
+        2.7
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

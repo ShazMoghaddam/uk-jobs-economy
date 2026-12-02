@@ -1,0 +1,40 @@
+{
+  "options": {
+    "heading": "Inactive people by reason, thousands",
+    "horizontal": true,
+    "labels": [
+      "Long-term sick",
+      "Studying",
+      "Family or home",
+      "Retired early",
+      "Other reason",
+      "Temporarily sick"
+    ],
+    "series": [
+      "Before Covid (Dec 2019 to Feb 2020)",
+      "Now (Jul to Sep 2026)"
+    ],
+    "theme": "light",
+    "values": [
+      [
+        2118,
+        2165,
+        1872,
+        1118,
+        963,
+        174
+      ],
+      [
+        2681,
+        2471,
+        1591,
+        1057,
+        1048,
+        188
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
