@@ -5,7 +5,6 @@ numbers always agree. Run from the repository root:
 """
 
 import math
-import random
 from pathlib import Path
 
 import pandas as pd
@@ -15,7 +14,6 @@ import bezel_charts as bc
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 
-random.seed(2026)  # stable gradient ids, so rerunning gives identical files
 data = pd.read_csv(ROOT / "data" / "labour_market.csv", parse_dates=["date"], date_format="%Y-%m").set_index("date")
 
 
