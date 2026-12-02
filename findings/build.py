@@ -14,7 +14,6 @@ from __future__ import annotations
 
 import json
 import math
-import random
 from pathlib import Path
 
 import numpy as np
@@ -570,9 +569,6 @@ def update_readme(f: dict) -> None:
 
 
 def main() -> None:
-    # bezel-charts gives each gradient a random id so charts can share a page. A fixed seed keeps the
-    # files identical from one run to the next, so only real changes in the data show up in git.
-    random.seed(2026)
     lm, pay, sources = load()
     findings = {
         "lm": lm,
