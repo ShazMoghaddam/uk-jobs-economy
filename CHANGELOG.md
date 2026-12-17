@@ -13,6 +13,8 @@ arrives as its own pull request from the Refresh data workflow.
 - Dependabot, which this project didn't have: bezel-charts gets a pull request of its own, checked monthly, and
   the other Python packages and the GitHub Actions are grouped
 - The checks can be run by hand from the Actions tab
+- The Refresh data workflow now commits the charts' data snapshots (`charts/*.spec.json`) along with the
+  charts. It left them out, so each monthly refresh failed the checks on main
 - Each chart now has a data snapshot next to it (`charts/<name>.spec.json`, from Bezel Charts 1.13.0): the
   exact data and options it was drawn from. If a future Bezel Charts release changes what a chart says, not
   just how it looks, the Redraw charts workflow stops and asks for a look instead of committing. Bezel Charts

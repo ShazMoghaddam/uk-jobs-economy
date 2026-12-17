@@ -2,7 +2,7 @@
   "options": {
     "centerLabel": "thousand",
     "compact": true,
-    "heading": "Why people aged 16 to 64 are inactive, Jul to Sep 2026",
+    "heading": "Why people aged 16 to 64 are inactive, Aug to Oct 2026",
     "height": 200,
     "labels": [
       "Long-term sick",
@@ -14,12 +14,12 @@
     ],
     "theme": "light",
     "values": [
-      2681,
-      2471,
-      1591,
-      1057,
-      1048,
-      188
+      2697,
+      2496,
+      1618,
+      1069,
+      1031,
+      189
     ],
     "width": 760
   },

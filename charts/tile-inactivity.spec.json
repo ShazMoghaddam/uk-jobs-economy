@@ -4,7 +4,6 @@
     "delta": "none",
     "heading": "Inactivity, 16 to 64",
     "labels": [
-      "Sep 2023",
       "Oct 2023",
       "Nov 2023",
       "Dec 2023",
@@ -39,12 +38,12 @@
       "May 2026",
       "Jun 2026",
       "Jul 2026",
-      "Aug 2026"
+      "Aug 2026",
+      "Sep 2026"
     ],
     "suffix": "%",
     "theme": "light",
     "values": [
-      21.9,
       22,
       22,
       22,
@@ -79,7 +78,8 @@
       20.9,
       20.9,
       20.9,
-      20.8
+      20.8,
+      20.9
     ],
     "width": 300
   },
