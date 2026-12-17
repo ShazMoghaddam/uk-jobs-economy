@@ -4,7 +4,6 @@
     "delta": "none",
     "heading": "Unemployment",
     "labels": [
-      "Sep 2023",
       "Oct 2023",
       "Nov 2023",
       "Dec 2023",
@@ -39,12 +38,12 @@
       "May 2026",
       "Jun 2026",
       "Jul 2026",
-      "Aug 2026"
+      "Aug 2026",
+      "Sep 2026"
     ],
     "suffix": "%",
     "theme": "light",
     "values": [
-      4,
       4,
       3.9,
       4.1,
@@ -79,7 +78,8 @@
       4.9,
       4.9,
       4.7,
-      4.6
+      4.6,
+      4.7
     ],
     "width": 300
   },

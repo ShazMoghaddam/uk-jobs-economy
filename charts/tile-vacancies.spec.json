@@ -1,9 +1,8 @@
 {
   "options": {
-    "deltaLabel": "since Oct 2023",
+    "deltaLabel": "since Nov 2023",
     "heading": "Job vacancies",
     "labels": [
-      "Oct 2023",
       "Nov 2023",
       "Dec 2023",
       "Jan 2024",
@@ -38,12 +37,12 @@
       "Jun 2026",
       "Jul 2026",
       "Aug 2026",
-      "Sep 2026"
+      "Sep 2026",
+      "Oct 2026"
     ],
     "suffix": "k",
     "theme": "light",
     "values": [
-      951,
       923,
       910,
       895,
@@ -67,7 +66,7 @@
       738,
       728,
       726,
-      730,
+      732,
       739,
       734,
       725,
@@ -76,9 +75,10 @@
       710,
       711,
       711,
-      708,
-      697,
-      690
+      707,
+      700,
+      695,
+      704
     ],
     "width": 300
   },

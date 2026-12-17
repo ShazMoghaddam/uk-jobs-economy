@@ -40,6 +40,7 @@ jobs:
             data/*.csv
             data/sources.json
             charts/*.svg
+            charts/*.spec.json
             findings/README.md
             README.md
           commit-message: "Update data and charts to ${{ steps.period.outputs.label }}"

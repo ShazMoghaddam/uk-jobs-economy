@@ -1,17 +1,17 @@
 {
   "options": {
     "decimals": 1,
-    "goal": 4.6,
-    "heading": "Unemployment rate by nation and region, Jul to Sep 2026",
+    "goal": 4.7,
+    "heading": "Unemployment rate by nation and region, Aug to Oct 2026",
     "horizontal": true,
     "labels": [
       "London",
       "West Midlands",
       "North East",
       "Yorkshire and The Humber",
-      "Scotland",
-      "North West",
       "East Midlands",
+      "North West",
+      "Scotland",
       "South East",
       "East of England",
       "South West",
@@ -22,18 +22,18 @@
     "theme": "light",
     "values": [
       [
-        6.4,
-        5.6,
-        5,
-        4.8,
-        4.7,
+        6.2,
+        5.7,
+        5.3,
+        4.9,
+        4.5,
+        4.5,
         4.4,
         4.3,
-        4.3,
-        4.1,
+        4,
+        3.8,
         3.5,
-        3.4,
-        2.2
+        2
       ]
     ],
     "width": 760
